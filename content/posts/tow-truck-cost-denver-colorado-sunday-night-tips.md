@@ -1,6 +1,6 @@
 ---
 title: "Tow Truck Cost Denver Colorado Sunday Night: What You'll Pay: Quick Guide"
-date: 2026-12-09
+date: 2026-12-10
 description: "Sunday night tow in Denver? Expect $100 to $250 for a local tow, more for after-hours surcharges. Here's how to avoid getting overcharged."
 tags: ["denver towing", "tow truck cost", "after hours towing", "sunday night tow", "flatbed tow"]
 slug: "tow-truck-cost-denver-colorado-sunday-night-tips"
