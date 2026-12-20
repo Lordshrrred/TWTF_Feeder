@@ -1,6 +1,6 @@
 ---
 title: "Car Battery Died in Parking Garage: How to Jump Start It Safely: Quick Guide"
-date: 2026-12-19
+date: 2026-12-20
 description: "Dead battery in a parking garage? Here's how to jump start it safely in tight spaces, what to do without a second car, and when to call for help."
 tags: ["dead battery", "jump start", "parking garage", "jumper cables", "roadside help"]
 slug: "car-battery-died-in-parking-garage-how-to-jump-start-guide"
