@@ -1,6 +1,6 @@
 ---
 title: "Car Stalled at Intersection: How to Push It to Safety: What To Do Next"
-date: 2026-12-20
+date: 2026-12-21
 description: "Car stalled at an intersection? Here is how to get it moving, who pushes, which way to steer, and when to stop and call for a tow instead."
 tags: ["stalled car", "intersection", "pushing a car", "roadside safety", "breakdown"]
 slug: "car-stalled-at-intersection-pushing-it-to-safety-tips"
