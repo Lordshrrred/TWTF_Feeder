@@ -1,6 +1,6 @@
 ---
 title: "Towing Cost Miami Florida Flatbed: What You'll Pay Right Now: What Drivers Should Know"
-date: 2026-12-23
+date: 2026-12-24
 description: "A flatbed tow in Miami typically runs $100 to $200 local, plus per-mile fees. Here's what drives the price and how to avoid getting overcharged."
 tags: ["towing cost", "Miami", "flatbed tow", "roadside emergency", "Florida"]
 slug: "towing-cost-miami-florida-flatbed-help"
