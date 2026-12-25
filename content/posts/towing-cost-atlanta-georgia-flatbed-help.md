@@ -1,6 +1,6 @@
 ---
 title: "Towing Cost Atlanta Georgia Flatbed: What You'll Pay Right Now: What To Do Next"
-date: 2026-12-24
+date: 2026-12-25
 description: "A flatbed tow in Atlanta typically runs $100 to $200 for a local hookup and short haul. Here's what drives the price and how to avoid getting gouged."
 tags: ["towing cost", "flatbed towing", "Atlanta", "roadside assistance", "tow truck"]
 slug: "towing-cost-atlanta-georgia-flatbed-help"
